@@ -40,24 +40,37 @@ Exploratory Data Analysis was conducted to understand the distribution, relation
 
 
 ## KEY INSIGHTS
-### Which products generate the highest total sales?
+The analysis of the sales dataset revealed several important patterns related to product performance, regional sales distribution, and overall revenue generation.
 
-  1. Ribabyclor - € 240,597.00
-  2. Relenstrel Exurabine	- € 107,272.00
-  3. Dexmeprazole Transnuvia - € 93,600.00
-  4. Tetratanyl - € 64,386.00
-  5. Morphizolid Tianalin - € 56,392.00
+### Product Sales Performance
+The results show that Ribabyclor is the highest revenue-generating product with total sales of €240,597.00, making it the most significant contributor to overall sales. This is followed by Relenstrel Exurabine with €107,272.00 and Dexmeprazole Transnuvia with €93,600.00. Other notable high-performing products include Tetratanyl (€64,386.00) and Morphizolid Tianalin (€56,392.00). These products represent the strongest contributors to the company’s sales performance.
 
-### Which country performs best in terms of sales?
-Poland had the highest sales of € 1,140,558.00.
+### Regional Sales Performance
+From the regional perspective, Poland recorded the highest sales among all countries, generating €1,140,558.00 in total revenue. This indicates that Poland represents the company’s most valuable market within the dataset and plays a major role in overall revenue generation.
 
-### How does sales performance change over time (yearly sales trend)?
-There has been a steady increase of sales from 2017 to 2018.
+### Sales Trend Over Time
+The yearly sales trend shows a steady increase in sales between 2017 and 2018, suggesting positive growth in business performance during this period. This upward trend may indicate increasing product demand, improved distribution, or more effective sales strategies.
 
-### What are the top and bottom performing products?
-- Ribabyclor is the best performing product with a sale of € 240,597.00.
-- Whiles Immurenol Temarate have the worst sales.
+### Top and Bottom Performing Products
+While Ribabyclor stands out as the top-performing product in terms of total sales, Immurenol Temarate recorded the lowest sales among the products in the dataset. This indicates a significant difference in demand across products, which may require further evaluation of product performance and market acceptance.
 
-### What is the total sales value across the dataset?
-In all the sum of sales of all the product sold was € 1,711,583.00.
+### Overall Revenue Performance
+Across the entire dataset, the total sales value amounted to €1,711,583.00. This figure represents the cumulative revenue generated from all products and markets included in the analysis.
 
+
+## RECCOMENDATION
+
+### 1. Focus on High-Performing Products
+Products such as Ribabyclor, Relenstrel Exurabine, and Dexmeprazole Transnuvia, which generate the highest sales, should receive greater business attention. The company should consider increasing production, strengthening marketing efforts, and ensuring consistent availability of these products to maximize revenue.
+
+### 2. Strengthen Market Presence in High-Performing Countries
+Since Poland recorded the highest sales, the company should further invest in this market by expanding distribution channels, strengthening partnerships with retailers or distributors, and implementing targeted marketing strategies to maintain and potentially increase sales performance in that region.
+
+### 3. Leverage the Positive Sales Growth Trend.
+The steady increase in sales from 2017 to 2018 indicates positive business growth. The company should analyze the factors that contributed to this growth—such as marketing strategies, product demand, or market expansion—and replicate these strategies to sustain or accelerate future growth.
+
+### 4. Review and Improve Low-Performing Products
+Products with low sales performance, such as Immurenol Temarate, should be evaluated to determine the reasons behind their poor performance. The company may consider improving marketing strategies, adjusting pricing, enhancing product features, or discontinuing the product if it continues to underperform.
+
+### 5. Use Data-Driven Decision Making
+With total sales of €1,711,583.00 recorded in the dataset, the company should continue to utilize sales data analysis to monitor performance, identify emerging trends, and guide strategic planning for future product development and market expansion.
